@@ -16,9 +16,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1797166736" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=1797166736" />
-  <img alt="GitHub Stats — Neofetch Style" src="dark_mode.svg?v=1797166736" width="985" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1797233884" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=1797233884" />
+  <img alt="GitHub Stats — Neofetch Style" src="dark_mode.svg?v=1797233884" width="985" />
 </picture>
 
 </div>
@@ -27,6 +27,6 @@
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-south-season.svg?v=1797166736" width="880" alt="3D Contribution Graph" />
+<img src="./profile-3d-contrib/profile-south-season.svg?v=1797233884" width="880" alt="3D Contribution Graph" />
 
 </div>
